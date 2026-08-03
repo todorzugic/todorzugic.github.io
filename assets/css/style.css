@@ -6,7 +6,7 @@ body::before{content:'';position:fixed;inset:0;background-image:url("data:image/
 body::after{content:'';position:fixed;inset:0;background-image:linear-gradient(rgba(0,229,160,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(0,229,160,.03) 1px,transparent 1px);background-size:60px 60px;pointer-events:none;z-index:0}
 #pulse-canvas{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.7}
 nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px 48px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border);background:rgba(10,10,10,.85);backdrop-filter:blur(20px)}
-.nav-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:18px;letter-spacing:-.5px;color:var(--text);text-decoration:none}
+.nav-logo{font-family:'Orbitron',sans-serif;font-weight:800;font-size:18px;letter-spacing:0;color:var(--text);text-decoration:none}
 .nav-logo span{color:var(--accent)}
 .nav-links{display:flex;gap:36px;list-style:none}
 .nav-links a{font-family:'DM Mono',monospace;font-size:12px;color:var(--muted);text-decoration:none;letter-spacing:.05em;transition:color .2s}
@@ -18,7 +18,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px 48px;display:fl
 .avail-dot{width:6px;height:6px;border-radius:50%;background:var(--accent);animation:pulse 2s ease infinite}
 .hero-tag{display:inline-flex;align-items:center;gap:8px;font-family:'DM Mono',monospace;font-size:11px;color:var(--accent);letter-spacing:.15em;text-transform:uppercase;margin-bottom:28px;opacity:0;animation:fadeUp .6s ease forwards .1s}
 .hero-tag::before{content:'';width:24px;height:1px;background:var(--accent)}
-.hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(52px,8vw,88px);line-height:.95;letter-spacing:-3px;margin-bottom:28px;opacity:0;animation:fadeUp .6s ease forwards .2s}
+.hero h1{font-family:'Orbitron',sans-serif;font-weight:800;font-size:clamp(52px,8vw,88px);line-height:.95;letter-spacing:-1px;margin-bottom:28px;opacity:0;animation:fadeUp .6s ease forwards .2s}
 .hero h1 .line2{color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.25)}
 .hero h1 .accent{color:var(--accent)}
 .hero-desc{font-size:17px;color:var(--muted);max-width:520px;line-height:1.7;margin-bottom:44px;opacity:0;animation:fadeUp .6s ease forwards .3s}
@@ -44,14 +44,14 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px 48px;display:fl
 section{position:relative;z-index:1;padding:100px 48px;max-width:1200px;margin:0 auto}
 .section-label{display:flex;align-items:center;gap:12px;font-family:'DM Mono',monospace;font-size:11px;color:var(--accent);letter-spacing:.15em;text-transform:uppercase;margin-bottom:16px}
 .section-label::after{content:'';flex:1;max-width:60px;height:1px;background:var(--accent);opacity:.4}
-.section-title{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(32px,5vw,52px);letter-spacing:-2px;line-height:1.05;margin-bottom:60px}
+.section-title{font-family:'Orbitron',sans-serif;font-weight:800;font-size:clamp(32px,5vw,52px);letter-spacing:-.5px;line-height:1.05;margin-bottom:60px}
 .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border)}
 .skill-card{background:var(--bg);padding:36px 32px;transition:background .25s;position:relative;overflow:hidden}
 .skill-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--accent);transform:scaleX(0);transition:transform .3s ease;transform-origin:left}
 .skill-card:hover{background:var(--bg2)}
 .skill-card:hover::before{transform:scaleX(1)}
 .skill-icon{font-family:'DM Mono',monospace;font-size:11px;color:var(--accent);letter-spacing:.1em;margin-bottom:14px;display:block}
-.skill-name{font-family:'Syne',sans-serif;font-weight:700;font-size:19px;margin-bottom:16px;letter-spacing:-.5px}
+.skill-name{font-family:'Orbitron',sans-serif;font-weight:700;font-size:19px;margin-bottom:16px;letter-spacing:0}
 .skill-tags{display:flex;flex-wrap:wrap;gap:8px}
 .tag{font-family:'DM Mono',monospace;font-size:10px;padding:5px 12px;background:var(--bg3);color:var(--muted);border:1px solid var(--border);letter-spacing:.05em;transition:border-color .2s}
 .skill-card:hover .tag{border-color:rgba(0,229,160,.12)}
@@ -69,7 +69,7 @@ section{position:relative;z-index:1;padding:100px 48px;max-width:1200px;margin:0
 .project-card:hover::after{opacity:1}
 .project-num{font-family:'DM Mono',monospace;font-size:10px;color:var(--muted2);letter-spacing:.1em;margin-bottom:28px;display:flex;align-items:center;justify-content:space-between}
 .project-type{font-family:'DM Mono',monospace;font-size:10px;padding:4px 10px;border:1px solid var(--accent);color:var(--accent);letter-spacing:.08em}
-.project-name{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(20px,2.5vw,28px);letter-spacing:-.5px;line-height:1.1;margin-bottom:14px}
+.project-name{font-family:'Orbitron',sans-serif;font-weight:800;font-size:clamp(20px,2.5vw,28px);letter-spacing:0;line-height:1.1;margin-bottom:14px}
 .project-desc{font-size:13px;color:var(--muted);line-height:1.7;margin-bottom:24px}
 .project-tech{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:24px}
 .tech-tag{font-family:'DM Mono',monospace;font-size:10px;padding:4px 10px;background:rgba(0,229,160,.08);color:var(--accent);border:1px solid rgba(0,229,160,.2);letter-spacing:.05em}
@@ -81,7 +81,7 @@ section{position:relative;z-index:1;padding:100px 48px;max-width:1200px;margin:0
 .exp-item:hover::before{transform:scaleY(1)}
 .exp-item:last-child{border-bottom:none}
 .exp-date{font-family:'DM Mono',monospace;font-size:11px;color:var(--muted2);letter-spacing:.08em;padding-top:4px;line-height:1.6}
-.exp-role{font-family:'Syne',sans-serif;font-weight:700;font-size:20px;letter-spacing:-.5px;margin-bottom:6px}
+.exp-role{font-family:'Orbitron',sans-serif;font-weight:700;font-size:20px;letter-spacing:0;margin-bottom:6px}
 .exp-company{font-family:'DM Mono',monospace;font-size:12px;color:var(--accent);letter-spacing:.05em;margin-bottom:16px}
 .exp-points{list-style:none;display:flex;flex-direction:column;gap:8px}
 .exp-points li{font-size:14px;color:var(--muted);padding-left:16px;position:relative;line-height:1.6}
@@ -95,7 +95,7 @@ section{position:relative;z-index:1;padding:100px 48px;max-width:1200px;margin:0
 .tool-dot{width:6px;height:6px;border-radius:50%;background:var(--accent);flex-shrink:0}
 .contact-section{border-top:1px solid var(--border)}
 .contact-inner{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
-.contact-big{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(40px,6vw,72px);letter-spacing:-3px;line-height:.95;margin-bottom:32px}
+.contact-big{font-family:'Orbitron',sans-serif;font-weight:800;font-size:clamp(40px,6vw,72px);letter-spacing:-1px;line-height:.95;margin-bottom:32px}
 .contact-big .outline{color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.2)}
 .contact-big .green{color:var(--accent)}
 .contact-links{display:flex;flex-direction:column;gap:1px;background:var(--border);border:1px solid var(--border)}
