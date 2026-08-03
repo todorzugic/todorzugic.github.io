@@ -64,6 +64,7 @@ section{position:relative;z-index:1;padding:100px 48px;max-width:1200px;margin:0
 .project-card:nth-child(5){grid-column:span 4}
 .project-card:nth-child(6){grid-column:span 4}
 .project-card:nth-child(7){grid-column:span 4}
+.project-card:nth-child(8){grid-column:span 12}
 .project-card::after{content:'';position:absolute;inset:0;background:radial-gradient(600px circle at var(--mouse-x,50%) var(--mouse-y,50%),rgba(0,229,160,.04),transparent 40%);opacity:0;transition:opacity .3s;pointer-events:none}
 .project-card:hover{background:var(--bg2)}
 .project-card:hover::after{opacity:1}
