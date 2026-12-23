@@ -28,4 +28,46 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://todorzugic.github.io/es/diseno-web-alicante/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://todorzugic.github.io/web-design-alicante/"/>
   </url>
+  <url>
+    <loc>https://todorzugic.github.io/wordpress-developer-alicante/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://todorzugic.github.io/wordpress-developer-alicante/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://todorzugic.github.io/es/wordpress-alicante/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://todorzugic.github.io/wordpress-developer-alicante/"/>
+  </url>
+  <url>
+    <loc>https://todorzugic.github.io/es/wordpress-alicante/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://todorzugic.github.io/wordpress-developer-alicante/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://todorzugic.github.io/es/wordpress-alicante/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://todorzugic.github.io/wordpress-developer-alicante/"/>
+  </url>
+  <url>
+    <loc>https://todorzugic.github.io/online-shop-alicante/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://todorzugic.github.io/online-shop-alicante/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://todorzugic.github.io/es/tienda-online-alicante/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://todorzugic.github.io/online-shop-alicante/"/>
+  </url>
+  <url>
+    <loc>https://todorzugic.github.io/es/tienda-online-alicante/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://todorzugic.github.io/online-shop-alicante/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://todorzugic.github.io/es/tienda-online-alicante/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://todorzugic.github.io/online-shop-alicante/"/>
+  </url>
+  <url>
+    <loc>https://todorzugic.github.io/web-app-developer-alicante/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://todorzugic.github.io/web-app-developer-alicante/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://todorzugic.github.io/es/aplicaciones-web-alicante/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://todorzugic.github.io/web-app-developer-alicante/"/>
+  </url>
+  <url>
+    <loc>https://todorzugic.github.io/es/aplicaciones-web-alicante/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://todorzugic.github.io/web-app-developer-alicante/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://todorzugic.github.io/es/aplicaciones-web-alicante/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://todorzugic.github.io/web-app-developer-alicante/"/>
+  </url>
 </urlset>
