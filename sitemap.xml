@@ -14,4 +14,18 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://todorzugic.github.io/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://todorzugic.github.io/"/>
   </url>
+  <url>
+    <loc>https://todorzugic.github.io/web-design-alicante/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://todorzugic.github.io/web-design-alicante/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://todorzugic.github.io/es/diseno-web-alicante/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://todorzugic.github.io/web-design-alicante/"/>
+  </url>
+  <url>
+    <loc>https://todorzugic.github.io/es/diseno-web-alicante/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://todorzugic.github.io/web-design-alicante/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://todorzugic.github.io/es/diseno-web-alicante/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://todorzugic.github.io/web-design-alicante/"/>
+  </url>
 </urlset>
