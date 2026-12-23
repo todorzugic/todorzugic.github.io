@@ -4,8 +4,8 @@ Text to copy and paste for the off-site steps. Use the same name, area and conta
 
 ## Your listing details (keep identical everywhere)
 
-- **Name:** Todor Zugic, Web Developer
-- **Category:** Website designer (primary); Software company, Internet marketing service (secondary)
+- **Name:** Todor Zugic (no extra keywords: Google suspends profiles that stuff keywords into the name)
+- **Category:** Web Designer (primary); Software company, Internet marketing service (secondary)
 - **Area:** Alicante, Comunidad Valenciana, Spain (service-area business: hide the street address)
 - **Areas served:** Alicante, Elche, San Vicente del Raspeig, Benidorm, Costa Blanca
 - **Website:** https://todorzugic.github.io/
