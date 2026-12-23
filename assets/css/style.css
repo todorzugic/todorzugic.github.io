@@ -113,4 +113,16 @@ footer{position:relative;z-index:1;border-top:1px solid var(--border);padding:28
 @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.8)}}
 @keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
 @keyframes scanMove{0%{background-position:0 0}100%{background-position:0 40px}}
-@media(max-width:960px){nav{padding:16px 24px}.nav-links{display:none}.hero{grid-template-columns:1fr;padding:100px 24px 80px}.hero-right{display:none}.skills-grid{grid-template-columns:1fr}section{padding:60px 24px}.project-card:nth-child(n){grid-column:span 12}.exp-item{grid-template-columns:1fr;gap:16px}.contact-inner{grid-template-columns:1fr;gap:40px}footer{padding:20px 24px;flex-direction:column;gap:12px;text-align:center}}
+.hero h1 .hero-tag{display:flex;width:fit-content;font-weight:400;line-height:1.4;letter-spacing:.15em}
+.service-desc{font-size:14px;color:var(--muted);line-height:1.7}
+.faq-list{border:1px solid var(--border)}
+.faq-item{border-bottom:1px solid var(--border);transition:background .2s}
+.faq-item:last-child{border-bottom:none}
+.faq-item:hover,.faq-item[open]{background:var(--bg2)}
+.faq-item summary{cursor:pointer;list-style:none;padding:24px 32px;font-family:'Orbitron',sans-serif;font-weight:700;font-size:16px;display:flex;justify-content:space-between;gap:24px;align-items:center}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:'+';font-family:'DM Mono',monospace;color:var(--accent);font-size:18px;flex-shrink:0}
+.faq-item[open] summary::after{content:'-'}
+.faq-item p{padding:0 32px 24px;font-size:14px;color:var(--muted);line-height:1.7;max-width:760px}
+.faq-item a,.footer-copy a{color:var(--accent);text-decoration:none}
+@media(max-width:960px){nav{padding:16px 24px}.nav-links{display:none}.hero{grid-template-columns:1fr;padding:100px 24px 80px}.hero-right{display:none}.skills-grid{grid-template-columns:1fr}section{padding:60px 24px}.project-card:nth-child(n){grid-column:span 12}.exp-item{grid-template-columns:1fr;gap:16px}.contact-inner{grid-template-columns:1fr;gap:40px}.faq-item summary{padding:20px;font-size:14px}.faq-item p{padding:0 20px 20px}footer{padding:20px 24px;flex-direction:column;gap:12px;text-align:center}}

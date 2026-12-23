@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://todorzugic.github.io/sitemap.xml
