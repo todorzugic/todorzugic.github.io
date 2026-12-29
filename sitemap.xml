@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://todorzugic.github.io/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://todorzugic.github.io/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://todorzugic.github.io/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://todorzugic.github.io/"/>
   </url>
   <url>
     <loc>https://todorzugic.github.io/es/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://todorzugic.github.io/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://todorzugic.github.io/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://todorzugic.github.io/"/>
@@ -69,5 +69,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://todorzugic.github.io/web-app-developer-alicante/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://todorzugic.github.io/es/aplicaciones-web-alicante/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://todorzugic.github.io/web-app-developer-alicante/"/>
+  </url>
+  <url>
+    <loc>https://todorzugic.github.io/hardest-working-web-developer-in-alicante/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
 </urlset>
